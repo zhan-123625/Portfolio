@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">个人作品集 - 我的专业展示</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Python Developer</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link" data-i18n="nav_home">首页</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">关于我</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav_projects">项目</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">联系</a></li>
+                </ul>
+                <div class="language-selector" id="language-selector">
+                    <button class="lang-btn active" data-lang="zh-CN" onclick="switchLanguage('zh-CN')">中文</button>
+                    <button class="lang-btn" data-lang="en" onclick="switchLanguage('en')">English</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title" data-i18n="hero_title">欢迎来到我的作品集</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">我是一名专业的开发者，专注于创造优秀的数字体验</p>
+                <button class="cta-button" onclick="scrollToSection('projects')" data-i18n="cta_button">查看我的作品</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title" data-i18n="about_title">关于我</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-intro">
+                            <h3 data-i18n="about_role">Python Developer</h3>
+                            <p data-i18n="about_description">我是一名专注于<strong>消息中间件</strong>、<strong>实时数据处理</strong>和<strong>高可用架构设计</strong>的后端开发工程师。拥有丰富的分布式系统开发经验，擅长构建高性能、可扩展的技术解决方案。</p>
+                            <p data-i18n="about_interests">在技术之外，我喜欢<strong>Rust</strong>编程语言，热爱动漫文化，特别是《幸运星》、《孤独摇滚》和《摇曳露营》等作品。这些兴趣让我保持创造力和对新事物的好奇心。</p>
+                        </div>
+                        
+                        <div class="skills">
+                            <h3 data-i18n="skills_title">技能专长</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag expert">Python</span>
+                                <span class="skill-tag expert">MongoDB</span>
+                                <span class="skill-tag intermediate">Next.js</span>
+                                <span class="skill-tag intermediate">ElasticSearch</span>
+                                <span class="skill-tag beginner">Rust</span>
+                            </div>
+                            <div class="skill-levels">
+                                <div class="skill-level">
+                                    <span class="level-indicator expert"></span>
+                                    <span class="level-text" data-i18n="expert_level">专家级</span>
+                                </div>
+                                <div class="skill-level">
+                                    <span class="level-indicator intermediate"></span>
+                                    <span class="level-text" data-i18n="intermediate_level">熟练级</span>
+                                </div>
+                                <div class="skill-level">
+                                    <span class="level-indicator beginner"></span>
+                                    <span class="level-text" data-i18n="beginner_level">入门级</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline">
+                            <h3 data-i18n="timeline_title">专业经历</h3>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2021-2023</div>
+                                <div class="timeline-content">
+                                    <h4>OpenAI</h4>
+                                    <p data-i18n="openai_role">软件工程师</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2017-2020</div>
+                                <div class="timeline-content">
+                                    <h4>Google</h4>
+                                    <p data-i18n="google_role">软件工程师</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2014-2016</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="stanford_university">斯坦福大学</h4>
+                                    <p data-i18n="stanford_degree">计算机科学硕士</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2010-2014</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="tsinghua_university">清华大学</h4>
+                                    <p data-i18n="tsinghua_degree">计算机科学与技术学士</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="achievements">
+                            <h3 data-i18n="achievements_title">个人成就</h3>
+                            <div class="achievement-tags">
+                                <span class="achievement-tag" data-i18n="tsinghua_honor">🏆 清华大学优秀毕业生</span>
+                                <span class="achievement-tag" data-i18n="microsoft_mvp">💎 微软MVP</span>
+                                <span class="achievement-tag" data-i18n="huawei_cert">🎯 华为开发者认证</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://kirineko.github.io/hita.png" alt="个人照片" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title" data-i18n="projects_title">我的项目</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" alt="项目1" class="project-image">
+                        <div class="project-info">
+                            <h3 data-i18n="project1_title">现代化Web应用</h3>
+                            <p data-i18n="project1_desc">这是一个创新的Web应用程序，展示了现代化的设计理念和技术实现。</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link" data-i18n="view_demo">查看演示</a>
+                                <a href="#" class="project-link" data-i18n="view_code">查看代码</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="项目2" class="project-image">
+                        <div class="project-info">
+                            <h3 data-i18n="project2_title">移动应用开发</h3>
+                            <p data-i18n="project2_desc">一个功能丰富的移动应用，提供优秀的用户体验和性能优化。</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link" data-i18n="view_demo">查看演示</a>
+                                <a href="#" class="project-link" data-i18n="view_code">查看代码</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="项目3" class="project-image">
+                        <div class="project-info">
+                            <h3 data-i18n="project3_title">数据分析平台</h3>
+                            <p data-i18n="project3_desc">一个数据驱动的解决方案，帮助用户更好地管理和分析信息。</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link" data-i18n="view_demo">查看演示</a>
+                                <a href="#" class="project-link" data-i18n="view_code">查看代码</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title" data-i18n="contact_title">联系我</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p data-i18n="contact_intro">如果您对我的工作感兴趣，或者想要合作，请随时联系我！我专注于Python开发和分布式系统架构，期待与您交流技术心得。</p>
+                        
+                        <div class="social-media">
+                            <h3 data-i18n="online_contact">在线联系</h3>
+                            <div class="social-links-vertical">
+                                <a href="https://kirineko.github.io" target="_blank" class="social-link-item">
+                                    <span class="social-icon">🌐</span>
+                                    <span class="social-text" data-i18n="personal_website">个人网页</span>
+                                    <span class="social-url">kirineko.github.io</span>
+                                </a>
+                                <a href="mailto:kirineko@qq.com" class="social-link-item">
+                                    <span class="social-icon">📧</span>
+                                    <span class="social-text" data-i18n="email">邮箱</span>
+                                    <span class="social-url">kirineko@qq.com</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-methods">
+                            <h3 data-i18n="contact_methods">联系方式</h3>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <span class="contact-label" data-i18n="email_label">📧 邮箱：</span>
+                                    <span class="contact-value">kirineko@qq.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-label" data-i18n="website_label">🌐 个人网页：</span>
+                                    <span class="contact-value">
+                                        <a href="https://kirineko.github.io" target="_blank" class="contact-link">https://kirineko.github.io</a>
+                                    </span>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="contact-label" data-i18n="location_label">📍 地区：</span>
+                                    <span class="contact-value" data-i18n="location_value">中国，北京</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="response-time">
+                            <p><strong data-i18n="response_time">💬 回复时间：通常在24小时内回复您的消息</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h3 data-i18n="send_message">发送消息</h3>
+                        <form class="contact-form" onsubmit="handleSubmit(event)">
+                            <div class="form-group">
+                                <label for="name" data-i18n="name_label">姓名 *</label>
+                                <input type="text" id="name" name="name" data-i18n="name_placeholder" placeholder="请输入您的姓名" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" data-i18n="email_label_form">邮箱 *</label>
+                                <input type="email" id="email" name="email" data-i18n="email_placeholder" placeholder="请输入您的邮箱地址" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" data-i18n="subject_label">主题</label>
+                                <input type="text" id="subject" name="subject" data-i18n="subject_placeholder" placeholder="请输入消息主题">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" data-i18n="message_label">留言 *</label>
+                                <textarea id="message" name="message" data-i18n="message_placeholder" placeholder="请详细描述您的需求或想法..." rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-button">
+                                <span class="button-text" data-i18n="send_button">发送消息</span>
+                                <span class="button-icon">📤</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer_copyright">&copy; 2024 我的作品集. 保留所有权利.</p>
+            <div class="social-links">
+                <a href="#" class="social-link" data-i18n="github">GitHub</a>
+                <a href="#" class="social-link" data-i18n="linkedin">LinkedIn</a>
+                <a href="#" class="social-link" data-i18n="twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="lang.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>

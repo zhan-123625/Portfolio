@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片链接测试</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .image-test {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .image-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .image-item {
+            text-align: center;
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px solid #e9ecef;
+        }
+        .image-item img {
+            max-width: 200px;
+            max-height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .image-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .image-link {
+            font-size: 12px;
+            color: #666;
+            word-break: break-all;
+            margin-top: 5px;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .status.success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        .tips {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .tips h3 {
+            color: #1976d2;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🖼️ 图片链接测试</h1>
+    <p>这个页面用于测试网站中使用的所有在线图片链接是否有效。</p>
+    
+    <div class="tips">
+        <h3>💡 使用提示</h3>
+        <ul>
+            <li>如果图片显示正常，说明链接有效</li>
+            <li>如果图片显示为破损图标，可能需要更换链接</li>
+            <li>所有图片都来自 Unsplash，免费且无需署名</li>
+            <li>您可以将这些图片下载到本地使用</li>
+        </ul>
+    </div>
+
+    <div class="image-test">
+        <h2>🎭 个人头像</h2>
+        <div class="image-container">
+            <div class="image-item">
+                <div class="image-title">自定义动漫头像</div>
+                <img src="https://kirineko.github.io/hita.png" 
+                     alt="动漫头像" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 加载成功'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 加载失败'">
+                <div class="status">检测中...</div>
+                <div class="image-link">https://kirineko.github.io/hita.png</div>
+            </div>
+            <div class="image-item">
+                <div class="image-title">备用商务头像</div>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" 
+                     alt="专业商务头像" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 可用'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 不可用'">
+                <div class="status">检测中...</div>
+                <div class="image-link">https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-test">
+        <h2>💻 项目展示图片</h2>
+        <div class="image-container">
+            <div class="image-item">
+                <div class="image-title">Web应用开发</div>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" 
+                     alt="Web应用开发" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 加载成功'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 加载失败'">
+                <div class="status">检测中...</div>
+                <div class="image-link">https://images.unsplash.com/photo-1498050108023-c5249f4df085</div>
+            </div>
+
+            <div class="image-item">
+                <div class="image-title">移动应用开发</div>
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" 
+                     alt="移动应用开发" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 加载成功'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 加载失败'">
+                <div class="status">检测中...</div>
+                <div class="image-link">https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c</div>
+            </div>
+
+            <div class="image-item">
+                <div class="image-title">数据分析平台</div>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" 
+                     alt="数据分析平台" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 加载成功'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 加载失败'">
+                <div class="status">检测中...</div>
+                <div class="image-link">https://images.unsplash.com/photo-1551288049-bebda4e38f71</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-test">
+        <h2>🔄 备用图片链接</h2>
+        <p>如果上述链接失效，您可以尝试以下备用链接：</p>
+        <div class="image-container">
+            <div class="image-item">
+                <div class="image-title">备用头像1</div>
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" 
+                     alt="备用头像" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 可用'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 不可用'">
+                <div class="status">检测中...</div>
+            </div>
+
+            <div class="image-item">
+                <div class="image-title">备用技术图片</div>
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop" 
+                     alt="备用技术图片" 
+                     onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='✓ 可用'"
+                     onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='✗ 不可用'">
+                <div class="status">检测中...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image-test">
+        <h2>📥 下载指南</h2>
+        <p>要下载这些图片到本地使用：</p>
+        <ol>
+            <li>右键点击图片 → "另存为"</li>
+            <li>保存到 `images/` 文件夹</li>
+            <li>修改 `index.html` 中的图片链接为本地路径</li>
+            <li>详细指南请参考 `images/DOWNLOAD_GUIDE.md`</li>
+        </ol>
+    </div>
+
+    <script>
+        // 统计加载结果
+        window.addEventListener('load', function() {
+            const images = document.querySelectorAll('img');
+            const successCount = document.querySelectorAll('.status.success').length;
+            const errorCount = document.querySelectorAll('.status.error').length;
+            
+            console.log(`图片加载统计：成功 ${successCount} 张，失败 ${errorCount} 张`);
+            
+            if (errorCount > 0) {
+                console.log('部分图片加载失败，建议检查网络连接或更换备用图片');
+            }
+        });
+    </script>
+</body>
+</html>
